@@ -40,7 +40,7 @@ Compile script. It is recommended to always use this script to compile libXray. 
 
 depends on git and go.
 
-By default, the build script does not clone [Xray-core](https://github.com/XTLS/Xray-core). It uses Go modules and pins the Chaos VPN fork `github.com/kibsoft/Xray-core` to `v1.260327.1-0.20261107185451-3161b1178a45` (upstream v26.10.31 plus bounded fast recovery). The same exact version is used in `go.mod` and `build/app/build.py`.
+By default, the build script does not clone [Xray-core](https://github.com/XTLS/Xray-core). It uses Go modules and pins the Chaos VPN fork `github.com/kibsoft/Xray-core` to `v1.260327.1-0.20261205192012-99f23ed4156b` (upstream v26.10.31 with bounded fast recovery and aggregate per-user speed limits). The same exact version is used in `go.mod` and `build/app/build.py`.
 Pass the optional `local` argument to use an existing local checkout at `../Xray-core` through a Go module `replace`.
 
 ### Usage
